@@ -1,0 +1,111 @@
+/* Start Global Style */
+body {
+  font-family: sans-serif;
+}
+:root {
+  --main-bg: #1e202b;
+  --main-color: #009ad8;
+  --second-color: #bfc1c8;
+  --second-bg: #262936;
+}
+p {
+  margin: 0px;
+}
+
+.second-bg {
+  background-color: var(--second-bg);
+}
+.second-color {
+  color: var(--second-color);
+}
+
+.main-bg {
+  background-color: var(--main-bg);
+}
+/* End Global Style */
+
+/* Start navbar Style */
+nav .nav-link {
+  color: #ffffff !important;
+}
+nav a.d-flex {
+  color: #ffffff;
+  font-weight: 700;
+}
+nav a span:last-child {
+  font-size: 10px;
+  color: rgb(191, 193, 200);
+}
+nav .collapse ul li.nav-item a.nav-link.active {
+  border: 2px solid var(--main-color);
+  color: var(--main-color) !important;
+}
+
+nav .collapse ul li.nav-item a.no-active {
+  transition: all 0.5s !important;
+  border: 2px solid transparent !important;
+}
+nav ul li.nav-item a.nav-link:hover {
+  border: 2px solid !important;
+  color: var(--main-color) !important;
+}
+/* End navbar Style */
+
+/* Start header style */
+header {
+  background-image: url(../images/banner.png);
+  background-position: center;
+  background-size: cover;
+  min-height: 350px;
+  background-color: #1e202b;
+}
+input {
+  border: 0;
+  background-color: var(--main-bg);
+  color: #ffffff;
+}
+input:focus {
+  outline: none;
+  border: 0;
+}
+
+header .header-input button {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  padding: 10px 30px;
+  border: none;
+  color: #ffffff;
+}
+/* End header style */
+
+/* Start Weather Style */
+.weather-section .row {
+  position: relative;
+  top: -150px;
+}
+.header-weather {
+  background-color: #2d303d;
+}
+.body-weather {
+  background-color: #323544;
+}
+/* End Weather Style */
+
+/* Start Footer Style */
+
+footer a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: var(--main-color);
+  background-color: var(--main-bg);
+  text-decoration: none;
+  transition: all 0.5s;
+}
+footer a:hover {
+  background-color: var(--main-color);
+  color: #ffffff;
+}
+/* End Footer Style */

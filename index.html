@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title -->
+    <title>Weather</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/weather.png" type="image/x-icon" />
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- Main Style -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- Start navbar -->
+    <nav class="navbar navbar-expand-lg main-bg p-5 navbar-dark">
+      <div class="container">
+        <a class="navbar-brand d-flex" href="#"
+          ><img width="65px" src="images/logo@2x.png" alt="" />
+          <div class="left-content d-flex flex-column ms-2">
+            <span>Weather </span>
+            <span>tagline goes here </span>
+          </div>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active py-1 px-4 mx-2 rounded-pill border-primary"
+                aria-current="page"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link px-4 py-1 mx-2 rounded-pill border-primary no-active"
+                href="#"
+                >News</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link px-4 py-1 mx-2 rounded-pill border-primary no-active"
+                href="#"
+                >Live Cameras</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link px-4 py-1 mx-2 rounded-pill border-primary no-active"
+                href="#"
+                >Photos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link px-4 py-1 mx-2 rounded-pill border-primary no-active"
+                href="#"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- End navbar -->
+
+    <!-- Start header -->
+    <header>
+      <div class="container d-flex flex-column">
+        <div class="header-input position-relative mt-5">
+          <input
+            id="searchInput"
+            type="text"
+            class="w-100 rounded-pill py-3 ps-4"
+            placeholder="Find your location"
+          />
+          <button id="searchBtn" class="rounded-pill bg-primary">Find</button>
+        </div>
+      </div>
+    </header>
+    <!-- End header -->
+
+    <!-- Start Main Section -->
+    <main>
+      <section class="weather-section main-bg">
+        <div class="container">
+          <div class="header-content">
+            <div id="rowData" class="row m-0 g-0"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- End Main Section -->
+
+    <!-- start Footer -->
+    <footer class="second-bg py-4">
+      <div class="container">
+        <div class="footer-content d-flex justify-content-between">
+          <input
+            type="text"
+            class="w-50 rounded-pill py-3 ps-4"
+            placeholder="Enter Your Email to Subscribe"
+          />
+          <div class="icons d-flex">
+            <a
+              class="d-flex justify-content-center align-items-center mx-1"
+              href="https://www.facebook.com/"
+              target="_blank"
+              ><i class="fa-brands fa-facebook-f fs-5"></i
+            ></a>
+            <a
+              class="d-flex justify-content-center align-items-center mx-1"
+              href="https://www.x.com/"
+              target="_blank"
+              ><i class="fa-brands fa-twitter fs-5"></i
+            ></a>
+            <a
+              class="d-flex justify-content-center align-items-center mx-1"
+              href="https://www.google.com/"
+              target="_blank"
+              ><i class="fa-brands fa-google-plus-g fs-5"></i
+            ></a>
+            <a
+              class="d-flex justify-content-center align-items-center mx-1"
+              href="https://www.pinterest.com/"
+              target="_blank"
+              ><i class="fa-brands fa-pinterest fs-5"></i
+            ></a>
+          </div>
+        </div>
+        <p class="text-center second-color mt-4">
+          Copyright 2014 Company name. Designed by Themezy. All rights reserved
+        </p>
+      </div>
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
