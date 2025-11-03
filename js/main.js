@@ -27,7 +27,7 @@ const months = [
 async function getWeather(country = "cairo") {
   try {
     let response = await fetch(
-      `http://api.weatherapi.com/v1/forecast.json?key=a169857e6c344e5890b01252253010&q=${country}&days=3`
+      `https://api.weatherapi.com/v1/forecast.json?key=a169857e6c344e5890b01252253010&q=${country}&days=3`
     );
     if (response.ok) {
       let data = await response.json();
