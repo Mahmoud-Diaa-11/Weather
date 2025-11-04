@@ -54,7 +54,7 @@ async function getWeather(country = "cairo") {
   } catch (error) {
     alert("error");
   }
-};
+}
 
 function displayDays(location, current, tommorow, afterTomorrow, allDate) {
   let box = `  <div class="col-lg-12 rounded-2">
@@ -136,9 +136,27 @@ function displayDays(location, current, tommorow, afterTomorrow, allDate) {
 
 searchInput.addEventListener("input", () => {
   if (searchInput.value == "") {
-    getWeather("cairo");
+    getWeather();
   } else {
     getWeather(searchInput.value);
   }
 });
-getWeather()
+
+function getUserLocation() {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        let lat = pos.coords.latitude;
+        let lon = pos.coords.longitude;
+        getWeather(`${lat},${lon}`);
+      },
+      () => {
+        getWeather();
+      }
+    );
+  } else {
+    getWeather();
+  }
+}
+
+getUserLocation();
